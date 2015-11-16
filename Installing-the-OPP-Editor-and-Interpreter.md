@@ -2,7 +2,7 @@ There are two ways to start using the OPP language:
 1. Download a pre-configured environment (recommended)
 2. Add to an existing eclipse environment
 
-**Download a pre-configured environment**
+_Download a pre-configured environment_
 
 You can download pre-configured Windows 32 and 64 bit eclipse environments that include the OPP editor and interpreter from [here](http://vainorepository.azurewebsites.net/). 
 
